@@ -534,7 +534,6 @@ async function viewUser(uix) {
       ${badges ? `<h2>Badges</h2><div class="Badges">${badges}</div>` : ""}
       ${p.s ? `<h2>Signature</h2><div class="Message Signature">${finishHtml(p.s, null)}</div>` : ""}
       ${p.l && p.l.length ? `<h2>Posts found in the archive <span class="Meta">(${p.l.length.toLocaleString()})</span></h2>
-        <p class="Meta">This profile's own history is not available, so this list was rebuilt from the discussions and comments in the archive.</p>
         <ul class="UserComments" id="UserComments"></ul><p><button type="button" id="UserCommentsMore">Show more</button></p>` : ""}
       ${p.m ? '<p class="Meta">Only the name of this account was captured.</p>' : ""}
       <p class="Meta"><a href="${CONFIG.forumBase}/profile/${encodeURIComponent(c[0])}" target="_blank" rel="noopener">View on the original forum</a></p>
